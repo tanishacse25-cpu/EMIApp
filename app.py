@@ -9,6 +9,13 @@ def health():
 
  @app.route("/")
 def health():
-    return "Loan-tracking"   
+    return "Loan-tracking"  
+    @app.route("/")
+def health():
+    return "Repayment-loan"
+@app.route("/")
+def health():
+    return "Health-insurance"
+ 
 if __name=="__main__"
 app.run=(debug=True)
