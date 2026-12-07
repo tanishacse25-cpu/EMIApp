@@ -5,7 +5,7 @@ def home():
     return "EMI App"
     @app.route("/")
 def health():
-    return "Admin control"
+    return "Admin-control"
 
  @app.route("/")
 def health():
