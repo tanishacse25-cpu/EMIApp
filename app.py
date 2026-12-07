@@ -6,5 +6,9 @@ def home():
     @app.route("/")
 def health():
     return "Active"
+
+ @app.route("/")
+def health():
+    return "Repayment-loan"   
 if __name=="__main__"
 app.run=(debug=True)
