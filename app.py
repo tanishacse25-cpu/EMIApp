@@ -5,10 +5,10 @@ def home():
     return "EMI App"
     @app.route("/")
 def health():
-    return "Active"
+    return "Admin control"
 
  @app.route("/")
 def health():
-    return "Repayment-loan"   
+    return "Loan-tracking"   
 if __name=="__main__"
 app.run=(debug=True)
