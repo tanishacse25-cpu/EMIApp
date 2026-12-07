@@ -15,7 +15,7 @@ def health():
     return "Repayment-loan"
 @app.route("/")
 def health():
-    return "Health-insurance"
+    return "health-insurance"
  
 if __name=="__main__"
 app.run=(debug=True)
